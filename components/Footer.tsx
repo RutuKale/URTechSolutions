@@ -129,7 +129,7 @@ export default function Footer() {
           </div>
         </div>
 
-        <div className="mt-12 flex flex-col sm:flex-row items-center justify-between gap-4 border-t border-white/10 pt-6 text-xs text-[#A6ADC8]">
+        <div className="mt-10 sm:mt-12 flex flex-col sm:flex-row items-center justify-between gap-3 sm:gap-4 border-t border-white/10 pt-6 text-center sm:text-left text-xs text-[#A6ADC8]">
           <p>
             &copy; {currentYear} UR Tech Solutions. All rights reserved.
           </p>

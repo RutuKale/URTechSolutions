@@ -126,16 +126,16 @@ export default function ContactForm() {
   };
 
   const inputBaseClass =
-    "mt-1.5 w-full rounded-xl border bg-[#0B0E23]/80 px-4 py-3 text-sm text-[#F8F5F1] placeholder-[#A6ADC8]/55 transition-colors focus:outline-none focus:ring-2 focus:ring-[#E8A87C]/70";
+    "mt-1.5 w-full rounded-xl border bg-[#0B0E23]/80 px-3.5 sm:px-4 py-3 text-base sm:text-sm text-[#F8F5F1] placeholder-[#A6ADC8]/55 transition-colors focus:outline-none focus:ring-2 focus:ring-[#E8A87C]/70";
 
   return (
     <section
       id="contact"
-      className="relative py-20 sm:py-28 bg-[#111633]/75 border-t border-white/5"
+      className="relative overflow-hidden py-14 sm:py-20 lg:py-28 bg-[#111633]/75 border-t border-white/5"
     >
       <div
         aria-hidden="true"
-        className="pointer-events-none absolute -top-20 left-1/2 -translate-x-1/2 h-72 w-[36rem] rounded-full bg-[#3B1E6D]/30 blur-[130px]"
+        className="pointer-events-none absolute -top-20 left-1/2 -translate-x-1/2 h-72 w-full max-w-[36rem] rounded-full bg-[#3B1E6D]/30 blur-[130px]"
       />
 
       <div className="relative mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
@@ -144,7 +144,7 @@ export default function ContactForm() {
             <span className="inline-block font-mono text-xs font-semibold uppercase tracking-[0.2em] text-[#E8A87C]">
               Start a Project
             </span>
-            <h2 className="mt-3 text-3xl font-extrabold tracking-tight text-[#F8F5F1] sm:text-4xl">
+            <h2 className="mt-3 text-2xl font-extrabold tracking-tight text-[#F8F5F1] sm:text-4xl">
               Let&apos;s Engineer Your{" "}
               <span className="text-copper-gradient">Next System</span>
             </h2>
@@ -155,10 +155,10 @@ export default function ContactForm() {
           </div>
         </ScrollReveal>
 
-        <div className="mt-14 grid gap-8 lg:grid-cols-12 items-start">
+        <div className="mt-10 sm:mt-14 grid gap-6 sm:gap-8 lg:grid-cols-12 items-start">
           {/* Left Column: Direct Contact Info & Trust Highlights */}
-          <ScrollReveal className="lg:col-span-5 space-y-6">
-            <div className="glass-card rounded-2xl p-6 sm:p-8 space-y-6">
+          <ScrollReveal className="lg:col-span-5 space-y-6 min-w-0">
+            <div className="glass-card rounded-2xl p-5 sm:p-8 space-y-5 sm:space-y-6">
               <div>
                 <h3 className="text-xl font-bold text-[#F8F5F1]">
                   Direct Consultation Channels
@@ -169,19 +169,19 @@ export default function ContactForm() {
                 </p>
               </div>
 
-              <div className="space-y-4">
+              <div className="space-y-3.5 sm:space-y-4">
                 <a
                   href="mailto:hello@urtechsolutions.com"
-                  className="flex items-start gap-4 rounded-xl border border-white/10 bg-[#0B0E23]/65 p-4 transition-colors hover:border-[#E8A87C]/45"
+                  className="flex items-start gap-3 sm:gap-4 rounded-xl border border-white/10 bg-[#0B0E23]/65 p-3.5 sm:p-4 transition-colors hover:border-[#E8A87C]/45"
                 >
                   <div className="flex h-10 w-10 shrink-0 items-center justify-center rounded-lg bg-[#D98A5F]/15 text-[#E8A87C]">
                     <Mail className="h-5 w-5" />
                   </div>
-                  <div>
+                  <div className="min-w-0">
                     <p className="font-mono text-xs uppercase tracking-wider text-[#A6ADC8]">
                       Email Us
                     </p>
-                    <p className="mt-0.5 text-sm font-semibold text-[#F8F5F1]">
+                    <p className="mt-0.5 break-all text-sm font-semibold text-[#F8F5F1]">
                       hello@urtechsolutions.com
                     </p>
                   </div>
@@ -189,12 +189,12 @@ export default function ContactForm() {
 
                 <a
                   href="tel:+919876543210"
-                  className="flex items-start gap-4 rounded-xl border border-white/10 bg-[#0B0E23]/65 p-4 transition-colors hover:border-[#E8A87C]/45"
+                  className="flex items-start gap-3 sm:gap-4 rounded-xl border border-white/10 bg-[#0B0E23]/65 p-3.5 sm:p-4 transition-colors hover:border-[#E8A87C]/45"
                 >
                   <div className="flex h-10 w-10 shrink-0 items-center justify-center rounded-lg bg-[#D98A5F]/15 text-[#E8A87C]">
                     <Phone className="h-5 w-5" />
                   </div>
-                  <div>
+                  <div className="min-w-0">
                     <p className="font-mono text-xs uppercase tracking-wider text-[#A6ADC8]">
                       Phone / WhatsApp
                     </p>
@@ -204,11 +204,11 @@ export default function ContactForm() {
                   </div>
                 </a>
 
-                <div className="flex items-start gap-4 rounded-xl border border-white/10 bg-[#0B0E23]/65 p-4">
+                <div className="flex items-start gap-3 sm:gap-4 rounded-xl border border-white/10 bg-[#0B0E23]/65 p-3.5 sm:p-4">
                   <div className="flex h-10 w-10 shrink-0 items-center justify-center rounded-lg bg-[#D98A5F]/15 text-[#E8A87C]">
                     <Clock className="h-5 w-5" />
                   </div>
-                  <div>
+                  <div className="min-w-0">
                     <p className="font-mono text-xs uppercase tracking-wider text-[#A6ADC8]">
                       Business Hours
                     </p>
@@ -218,11 +218,11 @@ export default function ContactForm() {
                   </div>
                 </div>
 
-                <div className="flex items-start gap-4 rounded-xl border border-white/10 bg-[#0B0E23]/65 p-4">
+                <div className="flex items-start gap-3 sm:gap-4 rounded-xl border border-white/10 bg-[#0B0E23]/65 p-3.5 sm:p-4">
                   <div className="flex h-10 w-10 shrink-0 items-center justify-center rounded-lg bg-[#D98A5F]/15 text-[#E8A87C]">
                     <MapPin className="h-5 w-5" />
                   </div>
-                  <div>
+                  <div className="min-w-0">
                     <p className="font-mono text-xs uppercase tracking-wider text-[#A6ADC8]">
                       Delivery Reach
                     </p>
@@ -247,8 +247,8 @@ export default function ContactForm() {
           </ScrollReveal>
 
           {/* Right Column: Firestore-Backed Inquiry Form */}
-          <ScrollReveal delayMs={100} className="lg:col-span-7">
-            <div className="glass-card rounded-2xl p-6 sm:p-8">
+          <ScrollReveal delayMs={100} className="lg:col-span-7 min-w-0">
+            <div className="glass-card rounded-2xl p-5 sm:p-8">
               {submittedId ? (
                 <div
                   role="status"

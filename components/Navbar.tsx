@@ -32,14 +32,14 @@ export default function Navbar() {
       }`}
     >
       <div className="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
-        <div className="flex h-20 items-center justify-between gap-4">
+        <div className="flex h-16 sm:h-20 items-center justify-between gap-3 sm:gap-4">
           {/* Brand Logo + Wordmark */}
           <a
             href="#top"
-            className="group flex items-center gap-3 focus:outline-none focus-visible:ring-2 focus-visible:ring-[#E8A87C] rounded-xl pr-2"
+            className="group flex min-w-0 items-center gap-2.5 sm:gap-3 focus:outline-none focus-visible:ring-2 focus-visible:ring-[#E8A87C] rounded-xl pr-1 sm:pr-2"
             aria-label="UR Tech Solutions Home"
           >
-            <div className="relative h-12 w-12 shrink-0 rounded-full p-[1.5px] bg-gradient-to-br from-[#E8A87C] via-[#D98A5F] to-[#3B1E6D] shadow-[0_0_20px_rgba(217,138,95,0.3)] transition-transform duration-300 group-hover:scale-105">
+            <div className="relative h-10 w-10 sm:h-12 sm:w-12 shrink-0 rounded-full p-[1.5px] bg-gradient-to-br from-[#E8A87C] via-[#D98A5F] to-[#3B1E6D] shadow-[0_0_20px_rgba(217,138,95,0.3)] transition-transform duration-300 group-hover:scale-105">
               <div className="h-full w-full overflow-hidden rounded-full bg-[#0B0E23]">
                 <Image
                   src="/logo.jpg"
@@ -51,11 +51,11 @@ export default function Navbar() {
                 />
               </div>
             </div>
-            <div className="flex flex-col">
-              <span className="text-lg font-extrabold tracking-tight text-[#F8F5F1] leading-none">
+            <div className="flex min-w-0 flex-col">
+              <span className="truncate text-base sm:text-lg font-extrabold tracking-tight text-[#F8F5F1] leading-none">
                 UR <span className="text-copper-gradient">Tech</span> Solutions
               </span>
-              <span className="mt-1 font-mono text-[10px] uppercase tracking-[0.18em] text-[#A6ADC8]">
+              <span className="mt-1 truncate font-mono text-[9px] sm:text-[10px] uppercase tracking-[0.14em] sm:tracking-[0.18em] text-[#A6ADC8]">
                 Custom Software &amp; ERP
               </span>
             </div>

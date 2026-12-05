@@ -97,7 +97,7 @@ export default function Solutions() {
     SOLUTION_CASES.find((item) => item.id === activeId) ?? SOLUTION_CASES[0];
 
   return (
-    <section id="solutions" className="relative py-20 sm:py-28">
+    <section id="solutions" className="relative overflow-hidden py-14 sm:py-20 lg:py-28">
       <div
         aria-hidden="true"
         className="pointer-events-none absolute right-0 top-1/3 h-80 w-80 rounded-full bg-[#3B1E6D]/30 blur-[120px]"
@@ -110,7 +110,7 @@ export default function Solutions() {
               <span className="inline-block font-mono text-xs font-semibold uppercase tracking-[0.2em] text-[#E8A87C]">
                 Real-World Problem Solving
               </span>
-              <h2 className="mt-3 text-3xl font-extrabold tracking-tight text-[#F8F5F1] sm:text-4xl">
+              <h2 className="mt-3 text-2xl font-extrabold tracking-tight text-[#F8F5F1] sm:text-4xl">
                 From Operational Friction to{" "}
                 <span className="text-copper-gradient">Measurable Impact</span>
               </h2>
@@ -127,7 +127,7 @@ export default function Solutions() {
           <div
             role="tablist"
             aria-label="Business problem scenarios"
-            className="mt-10 flex flex-wrap gap-3"
+            className="mt-8 sm:mt-10 grid grid-cols-1 sm:flex sm:flex-wrap gap-2.5 sm:gap-3"
           >
             {SOLUTION_CASES.map((item) => {
               const selected = item.id === current.id;
@@ -138,7 +138,7 @@ export default function Solutions() {
                   aria-selected={selected}
                   type="button"
                   onClick={() => setActiveId(item.id)}
-                  className={`rounded-xl px-5 py-3 text-sm font-semibold transition-all duration-200 focus:outline-none focus-visible:ring-2 focus-visible:ring-[#E8A87C] ${
+                  className={`w-full sm:w-auto text-center rounded-xl px-4 sm:px-5 py-3 text-sm font-semibold transition-all duration-200 focus:outline-none focus-visible:ring-2 focus-visible:ring-[#E8A87C] ${
                     selected
                       ? "bg-copper-gradient text-[#0B0E23] shadow-[0_10px_28px_-8px_rgba(217,138,95,0.6)]"
                       : "border border-white/10 bg-[#181D3D]/70 text-[#A6ADC8] hover:border-[#E8A87C]/40 hover:text-[#F8F5F1]"
@@ -153,11 +153,11 @@ export default function Solutions() {
 
         {/* Problem -> Solution -> Impact Interactive Panel */}
         <ScrollReveal delayMs={160}>
-          <div className="mt-8 grid gap-6 lg:grid-cols-3">
+          <div className="mt-6 sm:mt-8 grid gap-5 sm:gap-6 lg:grid-cols-3">
             {/* 1. Problem */}
-            <div className="glass-card rounded-2xl p-6 sm:p-7 flex flex-col justify-between border-l-2 border-l-rose-400/70">
+            <div className="glass-card rounded-2xl p-5 sm:p-7 flex flex-col justify-between border-l-2 border-l-rose-400/70">
               <div>
-                <div className="flex items-center justify-between gap-2">
+                <div className="flex flex-wrap items-center justify-between gap-2">
                   <span className="inline-flex items-center gap-1.5 rounded-full bg-rose-500/10 px-3 py-1 font-mono text-xs font-semibold text-rose-300 border border-rose-400/20">
                     <AlertTriangle className="h-3.5 w-3.5" />
                     01. The Problem
@@ -183,7 +183,7 @@ export default function Solutions() {
             </div>
 
             {/* 2. Solution */}
-            <div className="glass-card rounded-2xl p-6 sm:p-7 flex flex-col justify-between border-l-2 border-l-[#E8A87C]">
+            <div className="glass-card rounded-2xl p-5 sm:p-7 flex flex-col justify-between border-l-2 border-l-[#E8A87C]">
               <div>
                 <span className="inline-flex items-center gap-1.5 rounded-full bg-[#D98A5F]/15 px-3 py-1 font-mono text-xs font-semibold text-[#E8A87C] border border-[#E8A87C]/30">
                   <Cpu className="h-3.5 w-3.5" />
@@ -212,20 +212,20 @@ export default function Solutions() {
             </div>
 
             {/* 3. Impact */}
-            <div className="glass-card rounded-2xl p-6 sm:p-7 flex flex-col justify-between bg-gradient-to-br from-[#181D3D]/90 via-[#181D3D]/80 to-[#3B1E6D]/35">
+            <div className="glass-card rounded-2xl p-5 sm:p-7 flex flex-col justify-between bg-gradient-to-br from-[#181D3D]/90 via-[#181D3D]/80 to-[#3B1E6D]/35">
               <div>
                 <span className="inline-flex items-center gap-1.5 rounded-full bg-emerald-500/10 px-3 py-1 font-mono text-xs font-semibold text-emerald-300 border border-emerald-400/20">
                   <TrendingUp className="h-3.5 w-3.5" />
                   03. Business Impact
                 </span>
 
-                <div className="mt-5 space-y-4">
+                <div className="mt-5 space-y-3 sm:space-y-4">
                   {current.impactMetrics.map((metric) => (
                     <div
                       key={metric.label}
-                      className="rounded-xl bg-[#0B0E23]/75 px-4 py-3 border border-[#E8A87C]/15 flex items-baseline justify-between gap-4"
+                      className="rounded-xl bg-[#0B0E23]/75 px-3.5 sm:px-4 py-3 border border-[#E8A87C]/15 flex items-baseline justify-between gap-2 sm:gap-4"
                     >
-                      <span className="text-2xl font-extrabold text-copper-gradient">
+                      <span className="text-xl sm:text-2xl font-extrabold text-copper-gradient shrink-0">
                         {metric.value}
                       </span>
                       <span className="text-xs sm:text-sm font-medium text-[#F8F5F1]/90 text-right">

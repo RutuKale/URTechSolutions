@@ -52,7 +52,7 @@ export default function Services() {
   return (
     <section
       id="services"
-      className="relative py-20 sm:py-28 bg-[#111633]/65 border-t border-white/5"
+      className="relative overflow-hidden py-14 sm:py-20 lg:py-28 bg-[#111633]/65 border-t border-white/5"
     >
       {/* Subtle Background Wave Curve Accent */}
       <svg
@@ -75,7 +75,7 @@ export default function Services() {
             <span className="inline-block font-mono text-xs font-semibold uppercase tracking-[0.2em] text-[#E8A87C]">
               Core Capabilities
             </span>
-            <h2 className="mt-3 text-3xl font-extrabold tracking-tight text-[#F8F5F1] sm:text-4xl">
+            <h2 className="mt-3 text-2xl font-extrabold tracking-tight text-[#F8F5F1] sm:text-4xl">
               Software Engineered Around{" "}
               <span className="text-copper-gradient">Your Operations</span>
             </h2>
@@ -86,12 +86,12 @@ export default function Services() {
           </div>
         </ScrollReveal>
 
-        <div className="mt-14 grid gap-6 sm:grid-cols-2 lg:grid-cols-4">
+        <div className="mt-10 sm:mt-14 grid gap-5 sm:gap-6 sm:grid-cols-2 lg:grid-cols-4">
           {SERVICES.map((service, index) => {
             const Icon = service.icon;
             return (
               <ScrollReveal key={service.title} delayMs={index * 90}>
-                <article className="glass-card group relative flex h-full flex-col rounded-2xl p-6 transition-all duration-300 hover:-translate-y-1.5">
+                <article className="glass-card group relative flex h-full flex-col rounded-2xl p-5 sm:p-6 transition-all duration-300 hover:-translate-y-1.5">
                   <div className="mb-5 flex h-12 w-12 items-center justify-center rounded-xl border border-[#E8A87C]/30 bg-gradient-to-br from-[#D98A5F]/20 to-[#3B1E6D]/30 text-[#E8A87C] transition-transform duration-300 group-hover:scale-110 group-hover:shadow-[0_0_24px_rgba(217,138,95,0.35)]">
                     <Icon className="h-6 w-6" />
                   </div>
