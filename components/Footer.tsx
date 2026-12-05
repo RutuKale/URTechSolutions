@@ -3,6 +3,7 @@ import { Instagram, Linkedin, Mail, ArrowUpRight } from "lucide-react";
 
 const QUICK_LINKS = [
   { label: "Services", href: "#services" },
+  { label: "Projects", href: "#projects" },
   { label: "Solutions", href: "#solutions" },
   { label: "Process", href: "#process" },
   { label: "Why Us", href: "#why-us" },
@@ -94,7 +95,7 @@ export default function Footer() {
             </h3>
             <div className="flex items-center gap-3">
               <a
-                href="https://instagram.com"
+                href="https://www.instagram.com/urtech_solutions/"
                 target="_blank"
                 rel="noopener noreferrer"
                 aria-label="UR Tech Solutions on Instagram"
@@ -103,7 +104,7 @@ export default function Footer() {
                 <Instagram className="h-4 w-4" />
               </a>
               <a
-                href="https://linkedin.com"
+                href="https://www.linkedin.com/in/ur-tech-solutions-98b643452/"
                 target="_blank"
                 rel="noopener noreferrer"
                 aria-label="UR Tech Solutions on LinkedIn"
@@ -112,7 +113,7 @@ export default function Footer() {
                 <Linkedin className="h-4 w-4" />
               </a>
               <a
-                href="mailto:hello@urtechsolutions.com"
+                href="mailto:info@urtechsolutions.in"
                 aria-label="Email UR Tech Solutions"
                 className="flex h-10 w-10 items-center justify-center rounded-xl border border-white/10 bg-[#181D3D]/80 text-[#A6ADC8] transition-all hover:border-[#E8A87C]/60 hover:text-[#E8A87C] hover:-translate-y-0.5"
               >

@@ -3,9 +3,11 @@
 import { useEffect, useState } from "react";
 import Image from "next/image";
 import { Menu, X, ArrowUpRight } from "lucide-react";
+import ThemeToggle from "./ThemeToggle";
 
 const NAV_LINKS = [
   { label: "Services", href: "#services" },
+  { label: "Projects", href: "#projects" },
   { label: "Solutions", href: "#solutions" },
   { label: "Process", href: "#process" },
   { label: "Why Us", href: "#why-us" },
@@ -70,15 +72,16 @@ export default function Navbar() {
               <a
                 key={link.href}
                 href={link.href}
-                className="rounded-lg px-3.5 py-2 text-sm font-medium text-[#A6ADC8] transition-colors duration-200 hover:bg-[#181D3D]/70 hover:text-[#F8F5F1] focus:outline-none focus-visible:ring-2 focus-visible:ring-[#E8A87C]"
+                className="rounded-lg px-2.5 lg:px-3.5 py-2 text-sm font-medium text-[#A6ADC8] transition-colors duration-200 hover:bg-[#181D3D]/70 hover:text-[#F8F5F1] focus:outline-none focus-visible:ring-2 focus-visible:ring-[#E8A87C] whitespace-nowrap"
               >
                 {link.label}
               </a>
             ))}
           </nav>
 
-          {/* Desktop CTA & Mobile Menu Toggle */}
-          <div className="flex items-center gap-3">
+          {/* Desktop CTA, Theme Toggle & Mobile Menu Toggle */}
+          <div className="flex items-center gap-2.5 sm:gap-3">
+            <ThemeToggle />
             <a
               href="#contact"
               className="hidden sm:inline-flex items-center gap-1.5 rounded-xl bg-copper-gradient px-5 py-2.5 text-sm font-semibold text-[#0B0E23] shadow-[0_8px_24px_-6px_rgba(217,138,95,0.55)] transition-all duration-200 hover:brightness-110 hover:-translate-y-0.5 active:translate-y-0 focus:outline-none focus-visible:ring-2 focus-visible:ring-[#F8F5F1]"

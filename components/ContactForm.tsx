@@ -17,10 +17,13 @@ import { getFirebaseDb } from "@/lib/firebase";
 import ScrollReveal from "./ScrollReveal";
 
 const SERVICE_OPTIONS = [
-  "Custom ERP Solution",
-  "Website Development",
-  "Business System",
-  "Web/Mobile Application",
+  "AI Website Development",
+  "Software Development",
+  "ERP Development",
+  "Custom Software Development",
+  "AI Workflows",
+  "AI Automations",
+  "AI Agent Development",
   "Other",
 ] as const;
 
@@ -45,7 +48,7 @@ const INITIAL_FORM: FormState = {
   name: "",
   email: "",
   phone: "",
-  service: "Custom ERP Solution",
+  service: "ERP Development",
   budgetTimeline: "",
   details: "",
 };
@@ -71,10 +74,6 @@ export default function ContactForm() {
     }
     if (!form.service) {
       nextErrors.service = "Please select a service.";
-    }
-    if (form.details.trim().length < 15) {
-      nextErrors.details =
-        "Please share at least a brief description of your project or problem (15+ characters).";
     }
     return nextErrors;
   };
@@ -171,7 +170,7 @@ export default function ContactForm() {
 
               <div className="space-y-3.5 sm:space-y-4">
                 <a
-                  href="mailto:hello@urtechsolutions.com"
+                  href="mailto:info@urtechsolutions.in"
                   className="flex items-start gap-3 sm:gap-4 rounded-xl border border-white/10 bg-[#0B0E23]/65 p-3.5 sm:p-4 transition-colors hover:border-[#E8A87C]/45"
                 >
                   <div className="flex h-10 w-10 shrink-0 items-center justify-center rounded-lg bg-[#D98A5F]/15 text-[#E8A87C]">
@@ -182,13 +181,13 @@ export default function ContactForm() {
                       Email Us
                     </p>
                     <p className="mt-0.5 break-all text-sm font-semibold text-[#F8F5F1]">
-                      hello@urtechsolutions.com
+                      info@urtechsolutions.in
                     </p>
                   </div>
                 </a>
 
                 <a
-                  href="tel:+919876543210"
+                  href="tel:+917841095520"
                   className="flex items-start gap-3 sm:gap-4 rounded-xl border border-white/10 bg-[#0B0E23]/65 p-3.5 sm:p-4 transition-colors hover:border-[#E8A87C]/45"
                 >
                   <div className="flex h-10 w-10 shrink-0 items-center justify-center rounded-lg bg-[#D98A5F]/15 text-[#E8A87C]">
@@ -199,7 +198,7 @@ export default function ContactForm() {
                       Phone / WhatsApp
                     </p>
                     <p className="mt-0.5 text-sm font-semibold text-[#F8F5F1]">
-                      +91 98765 43210
+                      +91 7841095520
                     </p>
                   </div>
                 </a>
@@ -213,7 +212,7 @@ export default function ContactForm() {
                       Business Hours
                     </p>
                     <p className="mt-0.5 text-sm font-semibold text-[#F8F5F1]">
-                      Mon – Sat, 9:30 AM – 7:00 PM IST
+                      Mon – Sat, 10:00 AM – 07:00 PM IST
                     </p>
                   </div>
                 </div>
@@ -227,7 +226,7 @@ export default function ContactForm() {
                       Delivery Reach
                     </p>
                     <p className="mt-0.5 text-sm font-semibold text-[#F8F5F1]">
-                      India &amp; Global Remote Engineering
+                      Jalgaon &amp; Pune
                     </p>
                   </div>
                 </div>
@@ -304,11 +303,10 @@ export default function ContactForm() {
                           if (errors.name) setErrors({ ...errors, name: undefined });
                         }}
                         aria-invalid={Boolean(errors.name)}
-                        className={`${inputBaseClass} ${
-                          errors.name
-                            ? "border-rose-400/70"
-                            : "border-white/15 focus:border-[#E8A87C]"
-                        }`}
+                        className={`${inputBaseClass} ${errors.name
+                          ? "border-rose-400/70"
+                          : "border-white/15 focus:border-[#E8A87C]"
+                          }`}
                       />
                       {errors.name && (
                         <p className="mt-1.5 text-xs text-rose-300">{errors.name}</p>
@@ -336,11 +334,10 @@ export default function ContactForm() {
                             setErrors({ ...errors, email: undefined });
                         }}
                         aria-invalid={Boolean(errors.email)}
-                        className={`${inputBaseClass} ${
-                          errors.email
-                            ? "border-rose-400/70"
-                            : "border-white/15 focus:border-[#E8A87C]"
-                        }`}
+                        className={`${inputBaseClass} ${errors.email
+                          ? "border-rose-400/70"
+                          : "border-white/15 focus:border-[#E8A87C]"
+                          }`}
                       />
                       {errors.email && (
                         <p className="mt-1.5 text-xs text-rose-300">
@@ -373,11 +370,10 @@ export default function ContactForm() {
                             setErrors({ ...errors, phone: undefined });
                         }}
                         aria-invalid={Boolean(errors.phone)}
-                        className={`${inputBaseClass} ${
-                          errors.phone
-                            ? "border-rose-400/70"
-                            : "border-white/15 focus:border-[#E8A87C]"
-                        }`}
+                        className={`${inputBaseClass} ${errors.phone
+                          ? "border-rose-400/70"
+                          : "border-white/15 focus:border-[#E8A87C]"
+                          }`}
                       />
                       {errors.phone && (
                         <p className="mt-1.5 text-xs text-rose-300">
@@ -452,7 +448,9 @@ export default function ContactForm() {
                       className="block text-sm font-medium text-[#F8F5F1]"
                     >
                       Project Details / Problem Statement{" "}
-                      <span className="text-[#E8A87C]">*</span>
+                      <span className="text-xs font-normal text-[#A6ADC8]">
+                        (Optional)
+                      </span>
                     </label>
                     <textarea
                       id="inquiry-details"
@@ -466,11 +464,10 @@ export default function ContactForm() {
                           setErrors({ ...errors, details: undefined });
                       }}
                       aria-invalid={Boolean(errors.details)}
-                      className={`${inputBaseClass} resize-y ${
-                        errors.details
-                          ? "border-rose-400/70"
-                          : "border-white/15 focus:border-[#E8A87C]"
-                      }`}
+                      className={`${inputBaseClass} resize-y ${errors.details
+                        ? "border-rose-400/70"
+                        : "border-white/15 focus:border-[#E8A87C]"
+                        }`}
                     />
                     {errors.details && (
                       <p className="mt-1.5 text-xs text-rose-300">

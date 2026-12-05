@@ -135,3 +135,121 @@ body {
     animation: none;
   }
 }
+
+/* ==========================================================================
+   Light Theme Overrides (applied when <html class="light">)
+   Dark theme remains 100% unchanged by default.
+   ========================================================================== */
+html.light body {
+  background-color: #f8fafc;
+  color: #0f172a;
+}
+
+html.light ::selection {
+  background-color: rgba(184, 93, 50, 0.2);
+  color: #0f172a;
+}
+
+html.light .text-copper-gradient {
+  background: linear-gradient(135deg, #b85d32 0%, #d98a5f 60%, #9a441d 100%);
+  -webkit-background-clip: text;
+  background-clip: text;
+  color: transparent;
+}
+
+html.light .glass-card {
+  background: linear-gradient(
+    145deg,
+    rgba(255, 255, 255, 0.92) 0%,
+    rgba(241, 245, 249, 0.96) 100%
+  );
+  border: 1px solid rgba(15, 23, 42, 0.08);
+  box-shadow: 0 10px 30px -15px rgba(15, 23, 42, 0.08);
+}
+
+html.light .glass-card:hover {
+  border-color: rgba(184, 93, 50, 0.4);
+  box-shadow: 0 20px 40px -20px rgba(184, 93, 50, 0.22),
+    0 8px 24px -12px rgba(15, 23, 42, 0.08);
+}
+
+html.light .circuit-grid-bg {
+  background-image: linear-gradient(
+      to right,
+      rgba(15, 23, 42, 0.04) 1px,
+      transparent 1px
+    ),
+    linear-gradient(
+      to bottom,
+      rgba(15, 23, 42, 0.04) 1px,
+      transparent 1px
+    );
+}
+
+/* Surface & Background Mappings (all opacity variants across all sections) */
+html.light [class*="bg-[#0B0E23]"] {
+  background-color: #f8fafc !important;
+}
+
+html.light header[class*="bg-[#0B0E23]"] {
+  background-color: rgba(248, 250, 252, 0.9) !important;
+  box-shadow: 0 4px 20px -8px rgba(15, 23, 42, 0.1) !important;
+}
+
+html.light [class*="bg-[#111633]"] {
+  background-color: #f1f5f9 !important;
+}
+
+html.light [class*="bg-[#181D3D]"] {
+  background-color: #ffffff !important;
+}
+
+html.light [class*="bg-white/"] {
+  background-color: rgba(15, 23, 42, 0.04) !important;
+}
+
+/* Text Mappings (all opacity variants) */
+html.light [class*="text-[#F8F5F1]"] {
+  color: #0f172a !important;
+}
+
+html.light [class*="text-[#A6ADC8]"] {
+  color: #475569 !important;
+}
+
+html.light [class*="text-[#E8A87C]"] {
+  color: #b85d32 !important;
+}
+
+/* Keep dark text on copper gradient buttons & badges */
+html.light .bg-copper-gradient,
+html.light .bg-copper-gradient * {
+  color: #0b0e23 !important;
+}
+
+/* Border & Divider Mappings */
+html.light [class*="border-white/"] {
+  border-color: rgba(15, 23, 42, 0.1) !important;
+}
+
+html.light [class*="border-[#E8A87C]"] {
+  border-color: rgba(184, 93, 50, 0.28) !important;
+}
+
+html.light [class*="divide-white/"] > :not(:last-child) {
+  border-color: rgba(15, 23, 42, 0.1) !important;
+}
+
+/* Form Controls */
+html.light input,
+html.light textarea,
+html.light select {
+  background-color: #ffffff !important;
+  color: #0f172a !important;
+  border-color: rgba(15, 23, 42, 0.18) !important;
+}
+
+html.light input::placeholder,
+html.light textarea::placeholder {
+  color: #64748b !important;
+}

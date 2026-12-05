@@ -1,6 +1,7 @@
 import Navbar from "@/components/Navbar";
 import Hero from "@/components/Hero";
 import Services from "@/components/Services";
+import Projects from "@/components/Projects";
 import Solutions from "@/components/Solutions";
 import Process from "@/components/Process";
 import WhyUs from "@/components/WhyUs";
@@ -14,6 +15,7 @@ export default function Home() {
       <main className="flex-1 overflow-x-clip">
         <Hero />
         <Services />
+        <Projects />
         <Solutions />
         <Process />
         <WhyUs />

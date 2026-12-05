@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 500" fill="none">
+  <rect width="800" height="500" fill="#0B0E23"/>
+  <rect x="24" y="24" width="752" height="452" rx="16" fill="#111633" stroke="#FFFFFF" stroke-opacity="0.1"/>
+  <rect x="24" y="24" width="752" height="52" rx="16" fill="#181D3D"/>
+  <circle cx="56" cy="50" r="10" fill="#D98A5F"/>
+  <text x="78" y="55" fill="#F8F5F1" font-family="system-ui, sans-serif" font-size="16" font-weight="700">Pharma Medical ERP System</text>
+  <text x="580" y="54" fill="#E8A87C" font-family="monospace" font-size="11" font-weight="600">BATCH &amp; GST SYNCED</text>
+
+  <!-- Top Metrics -->
+  <rect x="48" y="96" width="224" height="84" rx="12" fill="#181D3D" stroke="#FFFFFF" stroke-opacity="0.08"/>
+  <text x="64" y="122" fill="#A6ADC8" font-family="monospace" font-size="10">ACTIVE SKUs</text>
+  <text x="64" y="156" fill="#F8F5F1" font-family="system-ui, sans-serif" font-size="24" font-weight="800">14,820</text>
+
+  <rect x="288" y="96" width="224" height="84" rx="12" fill="#181D3D" stroke="#D98A5F" stroke-opacity="0.35"/>
+  <text x="304" y="122" fill="#E8A87C" font-family="monospace" font-size="10">EXPIRY ALERTS (30D)</text>
+  <text x="304" y="156" fill="#E8A87C" font-family="system-ui, sans-serif" font-size="24" font-weight="800">18 Batches</text>
+
+  <rect x="528" y="96" width="224" height="84" rx="12" fill="#181D3D" stroke="#FFFFFF" stroke-opacity="0.08"/>
+  <text x="544" y="122" fill="#A6ADC8" font-family="monospace" font-size="10">DAILY GST BILLING</text>
+  <text x="544" y="156" fill="#F8F5F1" font-family="system-ui, sans-serif" font-size="24" font-weight="800">₹4.85L</text>
+
+  <!-- Batch & Inventory Table -->
+  <rect x="48" y="200" width="704" height="252" rx="12" fill="#181D3D" stroke="#FFFFFF" stroke-opacity="0.08"/>
+  <text x="68" y="232" fill="#F8F5F1" font-family="system-ui, sans-serif" font-size="14" font-weight="700">Batch-Wise Stock, Expiry &amp; Wholesale Dispatch</text>
+  <rect x="68" y="252" width="664" height="42" rx="8" fill="#0B0E23"/>
+  <text x="84" y="278" fill="#F8F5F1" font-family="system-ui, sans-serif" font-size="12">Amoxicillin 500mg • Batch #AMX-904 • Exp: 11/2027</text>
+  <text x="615" y="278" fill="#E8A87C" font-family="monospace" font-size="12" font-weight="700">4,200 UNITS</text>
+
+  <rect x="68" y="306" width="664" height="42" rx="8" fill="#0B0E23"/>
+  <text x="84" y="332" fill="#F8F5F1" font-family="system-ui, sans-serif" font-size="12">Paracetamol 650mg • Batch #PCM-412 • Exp: 08/2027</text>
+  <text x="615" y="332" fill="#A6ADC8" font-family="monospace" font-size="12" font-weight="700">9,800 UNITS</text>
+
+  <rect x="68" y="360" width="664" height="42" rx="8" fill="#0B0E23"/>
+  <text x="84" y="386" fill="#F8F5F1" font-family="system-ui, sans-serif" font-size="12">Insulin Glargine • Cold Chain • Temp: 4.2°C</text>
+  <text x="615" y="386" fill="#E8A87C" font-family="monospace" font-size="12" font-weight="700">VERIFIED</text>
+</svg>

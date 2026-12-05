@@ -1,0 +1,45 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 500" fill="none">
+  <rect width="800" height="500" fill="#0B0E23"/>
+  <rect x="24" y="24" width="752" height="452" rx="16" fill="#111633" stroke="#FFFFFF" stroke-opacity="0.1"/>
+  <rect x="24" y="24" width="752" height="52" rx="16" fill="#181D3D"/>
+  <circle cx="56" cy="50" r="10" fill="#D98A5F"/>
+  <text x="78" y="55" fill="#F8F5F1" font-family="system-ui, sans-serif" font-size="16" font-weight="700">UR Stay Hotel Management System</text>
+  <text x="615" y="54" fill="#E8A87C" font-family="monospace" font-size="11" font-weight="600">OCCUPANCY: 88%</text>
+
+  <!-- Room Grid -->
+  <text x="48" y="106" fill="#F8F5F1" font-family="system-ui, sans-serif" font-size="14" font-weight="700">Live Room &amp; Housekeeping Board</text>
+  <rect x="48" y="124" width="164" height="92" rx="10" fill="#181D3D" stroke="#D98A5F" stroke-opacity="0.4"/>
+  <text x="64" y="152" fill="#E8A87C" font-family="monospace" font-size="12" font-weight="700">SUITE 101</text>
+  <text x="64" y="176" fill="#F8F5F1" font-family="system-ui, sans-serif" font-size="12">Occupied • 2 Nights</text>
+  <text x="64" y="198" fill="#A6ADC8" font-family="monospace" font-size="10">Check-out: Tomorrow</text>
+
+  <rect x="228" y="124" width="164" height="92" rx="10" fill="#181D3D" stroke="#FFFFFF" stroke-opacity="0.1"/>
+  <text x="244" y="152" fill="#F8F5F1" font-family="monospace" font-size="12" font-weight="700">DELUXE 102</text>
+  <text x="244" y="176" fill="#E8A87C" font-family="system-ui, sans-serif" font-size="12">Available • Clean</text>
+  <text x="244" y="198" fill="#A6ADC8" font-family="monospace" font-size="10">Ready for Check-in</text>
+
+  <rect x="408" y="124" width="164" height="92" rx="10" fill="#181D3D" stroke="#D98A5F" stroke-opacity="0.4"/>
+  <text x="424" y="152" fill="#E8A87C" font-family="monospace" font-size="12" font-weight="700">DELUXE 103</text>
+  <text x="424" y="176" fill="#F8F5F1" font-family="system-ui, sans-serif" font-size="12">Occupied • VIP</text>
+  <text x="424" y="198" fill="#A6ADC8" font-family="monospace" font-size="10">Room Service Active</text>
+
+  <rect x="588" y="124" width="164" height="92" rx="10" fill="#181D3D" stroke="#FFFFFF" stroke-opacity="0.1"/>
+  <text x="604" y="152" fill="#F8F5F1" font-family="monospace" font-size="12" font-weight="700">EXEC 104</text>
+  <text x="604" y="176" fill="#A6ADC8" font-family="system-ui, sans-serif" font-size="12">Housekeeping</text>
+  <text x="604" y="198" fill="#E8A87C" font-family="monospace" font-size="10">ETA: 15 mins</text>
+
+  <!-- Booking & Revenue Panel -->
+  <rect x="48" y="238" width="704" height="214" rx="12" fill="#181D3D" stroke="#FFFFFF" stroke-opacity="0.08"/>
+  <text x="68" y="270" fill="#F8F5F1" font-family="system-ui, sans-serif" font-size="14" font-weight="700">Channel Manager &amp; Front-Desk Check-ins</text>
+  <rect x="68" y="290" width="664" height="42" rx="8" fill="#0B0E23"/>
+  <text x="84" y="316" fill="#F8F5F1" font-family="system-ui, sans-serif" font-size="12">Booking #UR-8841 • Direct Web • 3 Nights</text>
+  <text x="610" y="316" fill="#E8A87C" font-family="monospace" font-size="12" font-weight="700">CONFIRMED</text>
+
+  <rect x="68" y="344" width="664" height="42" rx="8" fill="#0B0E23"/>
+  <text x="84" y="370" fill="#F8F5F1" font-family="system-ui, sans-serif" font-size="12">Booking #UR-8842 • OTA Sync • 1 Night</text>
+  <text x="610" y="370" fill="#A6ADC8" font-family="monospace" font-size="12" font-weight="700">CHECKED IN</text>
+
+  <rect x="68" y="398" width="664" height="42" rx="8" fill="#0B0E23"/>
+  <text x="84" y="424" fill="#F8F5F1" font-family="system-ui, sans-serif" font-size="12">GST Invoice &amp; Folio Auto-Settlement</text>
+  <text x="610" y="424" fill="#E8A87C" font-family="monospace" font-size="12" font-weight="700">SYNCED</text>
+</svg>
