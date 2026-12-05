@@ -1,0 +1,130 @@
+@import "tailwindcss";
+
+@theme inline {
+  --color-navy-950: #0b0e23;
+  --color-navy-900: #111633;
+  --color-indigo-850: #181d3d;
+  --color-copper-500: #d98a5f;
+  --color-copper-400: #e8a87c;
+  --color-violet-800: #3b1e6d;
+  --color-cream-50: #f8f5f1;
+  --color-slate-300: #a6adc8;
+  --font-sans: var(--font-plus-jakarta), ui-sans-serif, system-ui, sans-serif;
+  --font-mono: var(--font-jetbrains-mono), ui-monospace, SFMono-Regular, monospace;
+}
+
+html {
+  scroll-behavior: smooth;
+  scroll-padding-top: 5.5rem;
+}
+
+body {
+  background-color: #0b0e23;
+  color: #f8f5f1;
+  font-family: var(--font-plus-jakarta), ui-sans-serif, system-ui, sans-serif;
+  overflow-x: hidden;
+}
+
+::selection {
+  background-color: rgba(217, 138, 95, 0.35);
+  color: #f8f5f1;
+}
+
+.text-copper-gradient {
+  background: linear-gradient(135deg, #d98a5f 0%, #e8a87c 55%, #f4c8a6 100%);
+  -webkit-background-clip: text;
+  background-clip: text;
+  color: transparent;
+}
+
+.bg-copper-gradient {
+  background: linear-gradient(135deg, #d98a5f 0%, #e8a87c 100%);
+}
+
+.glass-card {
+  background: linear-gradient(
+    145deg,
+    rgba(24, 29, 61, 0.78) 0%,
+    rgba(17, 22, 51, 0.85) 100%
+  );
+  border: 1px solid rgba(232, 168, 124, 0.14);
+  backdrop-filter: blur(14px);
+  -webkit-backdrop-filter: blur(14px);
+}
+
+.glass-card:hover {
+  border-color: rgba(232, 168, 124, 0.35);
+  box-shadow: 0 20px 45px -20px rgba(217, 138, 95, 0.25),
+    0 0 35px -15px rgba(59, 30, 109, 0.55);
+}
+
+.circuit-grid-bg {
+  background-image: linear-gradient(
+      to right,
+      rgba(232, 168, 124, 0.04) 1px,
+      transparent 1px
+    ),
+    linear-gradient(
+      to bottom,
+      rgba(232, 168, 124, 0.04) 1px,
+      transparent 1px
+    );
+  background-size: 56px 56px;
+}
+
+@keyframes floatSlow {
+  0%,
+  100% {
+    transform: translateY(0px);
+  }
+  50% {
+    transform: translateY(-8px);
+  }
+}
+
+@keyframes pulseNode {
+  0%,
+  100% {
+    opacity: 0.55;
+    transform: scale(1);
+  }
+  50% {
+    opacity: 1;
+    transform: scale(1.18);
+  }
+}
+
+@keyframes dashFlow {
+  0% {
+    stroke-dashoffset: 240;
+  }
+  100% {
+    stroke-dashoffset: 0;
+  }
+}
+
+.animate-float-slow {
+  animation: floatSlow 6s ease-in-out infinite;
+}
+
+.animate-pulse-node {
+  transform-box: fill-box;
+  transform-origin: center;
+  animation: pulseNode 3.2s ease-in-out infinite;
+}
+
+.animate-dash-flow {
+  stroke-dasharray: 12 8;
+  animation: dashFlow 8s linear infinite;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+  .animate-float-slow,
+  .animate-pulse-node,
+  .animate-dash-flow {
+    animation: none;
+  }
+}
