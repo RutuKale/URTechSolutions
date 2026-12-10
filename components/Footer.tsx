@@ -74,7 +74,7 @@ const SOCIAL_LINKS = [
 ];
 
 export default function Footer() {
-  const currentYear = new Date().getFullYear();
+  const currentYear = 2026;
 
   return (
     <footer className="relative overflow-hidden border-t border-[#E8A87C]/15 bg-[#0B0E23] pt-14 pb-10">
