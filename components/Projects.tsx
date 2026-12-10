@@ -44,12 +44,12 @@ const PROJECTS: ProjectItem[] = [
     category: "Web Platforms",
     serviceType: "AI Website Development",
     summary:
-      "Modern e-commerce storefront and pet care portal featuring smart product discovery, grooming appointment booking, and live order tracking.",
-    outcome: "+140% online orders & repeat bookings",
+      "A pet shop e-commerce website and pet care portal featuring product discovery, grooming appointment booking and online order tracking.",
+    outcome: "Online orders & grooming bookings",
     tags: ["Next.js", "E-Commerce", "Booking Flow"],
     imageSrc: "/projects/samruddhi-pet-shop.png",
-    imageAlt: "Samruddhi Pet Shop web application preview",
-    expectedFile: "/projects/samruddhi-pet-shop.jpg",
+    imageAlt: "Samruddhi Pet Shop e-commerce website preview",
+    expectedFile: "/projects/samruddhi-pet-shop.png",
     icon: Sparkles,
   },
   {
@@ -59,12 +59,12 @@ const PROJECTS: ProjectItem[] = [
     category: "ERP & Software",
     serviceType: "Custom Software Development",
     summary:
-      "End-to-end hospital management platform unifying emergency triage, ICU bed availability, OPD scheduling, lab reports, and TPA billing.",
-    outcome: "4.2m average emergency triage",
+      "Hospital management software designed to centralize emergency triage, ICU bed availability, OPD appointment scheduling, laboratory reports and TPA billing.",
+    outcome: "Centralized hospital workflows",
     tags: ["Healthcare", "OPD & IPD", "Role-Based Access"],
     imageSrc: "/projects/golden-hour-hospital.png",
-    imageAlt: "Golden Hour Hospital management dashboard preview",
-    expectedFile: "/projects/golden-hour-hospital.jpg",
+    imageAlt: "Golden Hour Hospital management software dashboard",
+    expectedFile: "/projects/golden-hour-hospital.png",
     icon: Layers,
   },
   {
@@ -74,12 +74,12 @@ const PROJECTS: ProjectItem[] = [
     category: "ERP & Software",
     serviceType: "Software Development",
     summary:
-      "Full-stack restaurant POS and kitchen operations suite with live table floor plans, KOT routing, menu management, and daily revenue analytics.",
-    outcome: "3.2x faster table-to-kitchen sync",
+      "Restaurant management software with a point-of-sale (POS) system, kitchen order ticket (KOT) routing, table management, digital menus and daily revenue analytics.",
+    outcome: "Connected POS & kitchen operations",
     tags: ["POS & KOT", "Table Floor Plan", "Analytics"],
     imageSrc: "/projects/urlaziz-restaurant.png",
-    imageAlt: "URLaziz Restaurant Management System preview",
-    expectedFile: "/projects/urlaziz-restaurant.jpg",
+    imageAlt: "URLaziz restaurant management software preview",
+    expectedFile: "/projects/urlaziz-restaurant.png",
     icon: Code2,
   },
   {
@@ -89,12 +89,12 @@ const PROJECTS: ProjectItem[] = [
     category: "ERP & Software",
     serviceType: "Software Development",
     summary:
-      "Cloud hospitality platform managing room occupancy, front-desk check-ins, housekeeping status, OTA channel sync, and GST folio billing.",
-    outcome: "88% average room occupancy",
+      "Cloud-based hotel management software for room occupancy tracking, front-desk check-ins, housekeeping, online travel agency (OTA) channel synchronization and GST billing.",
+    outcome: "Centralized hotel operations",
     tags: ["Hospitality", "Channel Sync", "GST Billing"],
     imageSrc: "/projects/ur-stay-hotel.png",
-    imageAlt: "UR Stay Hotel Management System preview",
-    expectedFile: "/projects/ur-stay-hotel.svg",
+    imageAlt: "UR Stay hotel management software preview",
+    expectedFile: "/projects/ur-stay-hotel.png",
     icon: Workflow,
   },
   {
@@ -104,12 +104,12 @@ const PROJECTS: ProjectItem[] = [
     category: "AI & Agents",
     serviceType: "AI Automation Development",
     summary:
-      "Smart digital khata and accounting platform with automated payment reminders, GST invoice generation, and real-time cashflow insights.",
-    outcome: "Zero manual ledger reconciliation",
+      "Digital khata and accounting software for managing customer ledgers, automated payment reminders, GST invoices and cash flow reporting.",
+    outcome: "Digital ledger & payment tracking",
     tags: ["Fintech", "GST Invoicing", "Auto Reminders"],
     imageSrc: "/projects/digital-book.png",
-    imageAlt: "Digital Book accounting and ledger app preview",
-    expectedFile: "/projects/digital-book.jpg",
+    imageAlt: "Digital Book accounting and digital khata application preview",
+    expectedFile: "/projects/digital-book.png",
     icon: Bot,
   },
   {
@@ -119,12 +119,12 @@ const PROJECTS: ProjectItem[] = [
     category: "ERP & Software",
     serviceType: "ERP Development",
     summary:
-      "Enterprise pharmaceutical ERP tracking batch-wise stock, expiry alerts, cold-chain compliance, supplier purchase orders, and wholesale GST billing.",
-    outcome: "99.8% batch & expiry accuracy",
+      "Pharmacy management software and pharmaceutical ERP for batch-wise medicine inventory, expiry alerts, cold-chain compliance workflows, supplier purchase orders and wholesale GST billing.",
+    outcome: "Batch inventory & expiry tracking",
     tags: ["Pharma ERP", "Batch & Expiry", "GST Compliance"],
     imageSrc: "/projects/pharma-medical-erp.png",
-    imageAlt: "Pharma Medical ERP System dashboard preview",
-    expectedFile: "/projects/pharma-medical-erp.jpg",
+    imageAlt: "Pharma Medical ERP pharmacy management dashboard",
+    expectedFile: "/projects/pharma-medical-erp.png",
     icon: Database,
   },
 ];
@@ -147,6 +147,7 @@ export default function Projects() {
   return (
     <section
       id="projects"
+      aria-labelledby="projects-heading"
       className="relative overflow-hidden py-14 sm:py-20 lg:py-28 border-t border-white/5"
     >
       {/* Subtle Ambient Glows */}
@@ -166,19 +167,20 @@ export default function Projects() {
               <span className="inline-block font-mono text-xs font-semibold uppercase tracking-[0.2em] text-[#E8A87C]">
                 Featured Projects
               </span>
-              <h2 className="mt-3 text-2xl font-extrabold tracking-tight text-[#F8F5F1] sm:text-4xl">
-                Solutions We&apos;ve Engineered{" "}
-                <span className="text-copper-gradient">In Production</span>
+              <h2 id="projects-heading" className="mt-3 text-2xl font-extrabold tracking-tight text-[#F8F5F1] sm:text-4xl">
+                Custom Software &amp; ERP{" "}
+                <span className="text-copper-gradient">Development Projects</span>
               </h2>
               <p className="mt-4 text-sm sm:text-base text-[#A6ADC8]">
-                A showcase of six custom software, ERP, web, and AI automation
-                systems designed to solve complex real-world bottlenecks.
+                Explore UR Tech Solutions’ portfolio of custom software development,
+                ERP systems, e-commerce websites and automation projects for
+                healthcare, hospitality, retail and pharmaceutical businesses.
               </p>
             </div>
 
             {/* Responsive Category Filter */}
             <div
-              role="tablist"
+              role="group"
               aria-label="Filter projects by category"
               className="grid grid-cols-2 sm:flex sm:flex-wrap gap-2"
             >
@@ -187,8 +189,7 @@ export default function Projects() {
                 return (
                   <button
                     key={category}
-                    role="tab"
-                    aria-selected={selected}
+                    aria-pressed={selected}
                     type="button"
                     onClick={() => setActiveCategory(category)}
                     className={`rounded-xl px-3.5 py-2 text-xs sm:text-sm font-semibold transition-all duration-200 focus:outline-none focus-visible:ring-2 focus-visible:ring-[#E8A87C] ${selected
@@ -204,13 +205,17 @@ export default function Projects() {
           </div>
         </ScrollReveal>
 
-        {/* 6-Project Grid */}
+        <p className="sr-only" role="status">
+          {filteredProjects.length} projects shown
+        </p>
+
+        {/* Project Grid */}
         <div className="mt-10 sm:mt-12 grid gap-6 sm:grid-cols-2 lg:grid-cols-3">
           {filteredProjects.map((project, index) => {
             const Icon = project.icon;
             return (
               <ScrollReveal key={project.id} delayMs={index * 70}>
-                <article className="glass-card group flex h-full flex-col overflow-hidden rounded-2xl transition-all duration-300 hover:-translate-y-1.5">
+                <article id={project.id} aria-labelledby={`${project.id}-heading`} className="glass-card group scroll-mt-28 flex h-full flex-col overflow-hidden rounded-2xl transition-all duration-300 hover:-translate-y-1.5">
                   {/* Project Image Slot (16:10 Aspect Ratio) */}
                   <div className="relative aspect-[16/10] w-full overflow-hidden border-b border-white/10 bg-[#0B0E23]">
                     {project.imageSrc ? (
@@ -228,14 +233,14 @@ export default function Projects() {
                           className="pointer-events-none absolute inset-0 bg-gradient-to-tr from-[#3B1E6D]/35 via-transparent to-[#D98A5F]/20"
                         />
                         <div className="relative z-10 flex h-12 w-12 items-center justify-center rounded-2xl border border-[#E8A87C]/35 bg-[#181D3D]/90 text-[#E8A87C] shadow-[0_0_24px_rgba(217,138,95,0.25)] transition-transform duration-300 group-hover:scale-110">
-                          <Icon className="h-6 w-6" />
+                          <Icon aria-hidden="true" className="h-6 w-6" />
                         </div>
                         <div className="relative z-10 mt-3 inline-flex items-center gap-1.5 rounded-full border border-dashed border-[#E8A87C]/35 bg-[#111633]/90 px-3 py-1 font-mono text-[11px] text-[#E8A87C]">
-                          <ImagePlus className="h-3.5 w-3.5" />
-                          <span>Image Slot {project.number}</span>
+                          <ImagePlus aria-hidden="true" className="h-3.5 w-3.5" />
+                          <span>Project preview</span>
                         </div>
                         <p className="relative z-10 mt-1.5 font-mono text-[10px] text-[#A6ADC8]/80">
-                          {project.expectedFile}
+                          {project.title}
                         </p>
                       </div>
                     )}
@@ -253,7 +258,7 @@ export default function Projects() {
 
                   {/* Card Body */}
                   <div className="flex flex-1 flex-col p-5 sm:p-6">
-                    <h3 className="text-lg sm:text-xl font-bold text-[#F8F5F1] group-hover:text-[#E8A87C] transition-colors">
+                    <h3 id={`${project.id}-heading`} className="text-lg sm:text-xl font-bold text-[#F8F5F1] group-hover:text-[#E8A87C] transition-colors">
                       {project.title}
                     </h3>
 
@@ -261,10 +266,10 @@ export default function Projects() {
                       {project.summary}
                     </p>
 
-                    {/* Outcome Highlight */}
+                    {/* Project Focus */}
                     <div className="mt-4 rounded-xl border border-[#E8A87C]/15 bg-[#0B0E23]/70 px-3.5 py-2 flex items-center justify-between gap-2">
                       <span className="font-mono text-[10px] uppercase tracking-wider text-[#A6ADC8]">
-                        Impact
+                        Focus
                       </span>
                       <span className="text-xs font-bold text-copper-gradient text-right">
                         {project.outcome}
@@ -285,11 +290,11 @@ export default function Projects() {
                       </div>
 
                       <a
-                        href="#contact"
+                        href="/#contact"
                         aria-label={`Request a solution similar to ${project.title}`}
-                        className="inline-flex h-8 w-8 shrink-0 items-center justify-center rounded-lg border border-[#E8A87C]/30 bg-[#0B0E23]/80 text-[#E8A87C] transition-colors hover:bg-copper-gradient hover:text-[#0B0E23]"
+                        className="inline-flex h-8 w-8 shrink-0 items-center justify-center rounded-lg border border-[#E8A87C]/30 bg-[#0B0E23]/80 text-[#E8A87C] transition-colors hover:bg-copper-gradient hover:text-[#0B0E23] focus:outline-none focus-visible:ring-2 focus-visible:ring-[#E8A87C]"
                       >
-                        <ArrowUpRight className="h-4 w-4" />
+                        <ArrowUpRight aria-hidden="true" className="h-4 w-4" />
                       </a>
                     </div>
                   </div>

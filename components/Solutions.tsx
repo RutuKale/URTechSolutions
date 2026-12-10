@@ -26,13 +26,13 @@ const SOLUTION_CASES: SolutionCase[] = [
   {
     id: "erp-unification",
     tabLabel: "Fragmented Spreadsheets",
-    category: "Custom ERP Platform",
-    problemTitle: "Disconnected Excel Sheets & Delayed Inventory Visibility",
+    category: "Custom ERP Software",
+    problemTitle: "Disconnected Spreadsheets & Inventory Management Challenges",
     problemDetail:
-      "Multi-branch operations relied on manual spreadsheet updates across sales, warehouse, and accounts—causing stock mismatches, duplicate invoicing, and hours of end-of-day reconciliation.",
-    solutionTitle: "Unified Cloud ERP Dashboard With Automated Ledger Sync",
+      "Businesses relying on disconnected spreadsheets for sales, warehouse inventory and accounting can face stock mismatches, duplicate invoices and time-consuming reconciliation across branches.",
+    solutionTitle: "Custom Cloud ERP & Inventory Management Software",
     solutionDetail:
-      "Engineered a role-based ERP centralizing purchase orders, live stock movement, barcode-ready dispatch, and automated billing into a single source of truth.",
+      "A custom ERP system can centralize purchase orders, real-time inventory tracking, barcode-ready dispatch and automated billing in one role-based business management platform.",
     architectureTags: [
       "Role-Based Access",
       "Real-Time Stock Ledger",
@@ -40,21 +40,21 @@ const SOLUTION_CASES: SolutionCase[] = [
       "Audit Trail",
     ],
     impactMetrics: [
-      { value: "78%", label: "Faster EOD reconciliation" },
-      { value: "Zero", label: "Duplicate invoice errors" },
-      { value: "100%", label: "Live multi-branch visibility" },
+      { value: "Faster", label: "End-of-day reconciliation" },
+      { value: "Fewer", label: "Duplicate invoice errors" },
+      { value: "Unified", label: "Multi-branch stock visibility" },
     ],
   },
   {
     id: "order-automation",
     tabLabel: "Manual Order Tracking",
     category: "Business Automation System",
-    problemTitle: "Order Status Lost Across WhatsApp Chats & Paper Slips",
+    problemTitle: "Manual Order Tracking Across WhatsApp & Paper Records",
     problemDetail:
-      "Customer orders and field updates lived in scattered chat threads and phone calls, leaving managers blind to production bottlenecks and delivery delays.",
-    solutionTitle: "Automated Order Pipeline & Instant Status Notifications",
+      "Scattered customer orders, chat messages and phone updates can make it difficult to track production bottlenecks, order status and delivery delays.",
+    solutionTitle: "Business Process Automation & Order Management Software",
     solutionDetail:
-      "Built a custom workflow engine tracking every order from intake through fulfillment, paired with automated customer notifications and live SLA alerts.",
+      "Custom workflow automation software can connect order intake, fulfillment and dispatch with automated WhatsApp and email notifications, customer status updates and SLA alerts.",
     architectureTags: [
       "Workflow Automation",
       "Stage-Gate Tracking",
@@ -62,21 +62,21 @@ const SOLUTION_CASES: SolutionCase[] = [
       "Manager Analytics",
     ],
     impactMetrics: [
-      { value: "3.4x", label: "Order throughput capacity" },
-      { value: "-64%", label: "Status inquiry calls" },
-      { value: "99.2%", label: "On-time dispatch tracking" },
+      { value: "Faster", label: "Order processing" },
+      { value: "Fewer", label: "Manual status inquiries" },
+      { value: "Live", label: "Dispatch status tracking" },
     ],
   },
   {
     id: "modern-web-portal",
     tabLabel: "Outdated Web Presence",
     category: "Web Platform & Portal",
-    problemTitle: "Slow Legacy Website Failing to Convert B2B & Retail Leads",
+    problemTitle: "Outdated Business Website & Limited Lead Generation",
     problemDetail:
-      "A dated static site lacked mobile responsiveness, clear service journeys, and self-service inquiry capture—losing high-intent prospects to modern competitors.",
-    solutionTitle: "High-Speed Web Application & Client Inquiry Portal",
+      "An outdated website with poor mobile responsiveness, unclear service information and limited inquiry options can make it harder to attract B2B and retail customers.",
+    solutionTitle: "SEO-Friendly Website Development & Client Portal",
     solutionDetail:
-      "Delivered a Next.js web platform featuring interactive product calculators, structured lead routing into cloud storage, and sub-second page transitions.",
+      "A responsive Next.js website and custom web application can combine technical SEO, interactive product calculators, cloud-based lead capture and performance optimization to support customer acquisition.",
     architectureTags: [
       "Next.js App Router",
       "Cloud Lead Capture",
@@ -84,9 +84,9 @@ const SOLUTION_CASES: SolutionCase[] = [
       "Technical SEO",
     ],
     impactMetrics: [
-      { value: "<0.9s", label: "First contentful load" },
-      { value: "+145%", label: "Qualified lead inquiries" },
-      { value: "24/7", label: "Automated lead routing" },
+      { value: "Faster", label: "Website loading experience" },
+      { value: "Better", label: "Lead capture opportunities" },
+      { value: "Auto", label: "Lead routing workflows" },
     ],
   },
 ];
@@ -97,7 +97,7 @@ export default function Solutions() {
     SOLUTION_CASES.find((item) => item.id === activeId) ?? SOLUTION_CASES[0];
 
   return (
-    <section id="solutions" className="relative overflow-hidden py-14 sm:py-20 lg:py-28">
+    <section id="solutions" aria-labelledby="solutions-heading" className="relative overflow-hidden py-14 sm:py-20 lg:py-28">
       <div
         aria-hidden="true"
         className="pointer-events-none absolute right-0 top-1/3 h-80 w-80 rounded-full bg-[#3B1E6D]/30 blur-[120px]"
@@ -110,14 +110,13 @@ export default function Solutions() {
               <span className="inline-block font-mono text-xs font-semibold uppercase tracking-[0.2em] text-[#E8A87C]">
                 Real-World Problem Solving
               </span>
-              <h2 className="mt-3 text-2xl font-extrabold tracking-tight text-[#F8F5F1] sm:text-4xl">
-                From Operational Friction to{" "}
-                <span className="text-copper-gradient">Measurable Impact</span>
+              <h2 id="solutions-heading" className="mt-3 text-2xl font-extrabold tracking-tight text-[#F8F5F1] sm:text-4xl">
+                Custom Business Software &amp;{" "}
+                <span className="text-copper-gradient">Automation Solutions</span>
               </h2>
             </div>
             <p className="max-w-md text-sm sm:text-base text-[#A6ADC8]">
-              Select a common business bottleneck below to explore how our custom
-              architecture transforms manual friction into automated growth.
+              Explore how UR Tech Solutions approaches common business challenges with custom ERP software, order management automation and SEO-friendly website development. These illustrative scenarios show potential solutions and benefits.
             </p>
           </div>
         </ScrollReveal>
@@ -125,7 +124,7 @@ export default function Solutions() {
         {/* Interactive Scenario Tabs */}
         <ScrollReveal delayMs={100}>
           <div
-            role="tablist"
+            role="group"
             aria-label="Business problem scenarios"
             className="mt-8 sm:mt-10 grid grid-cols-1 sm:flex sm:flex-wrap gap-2.5 sm:gap-3"
           >
@@ -134,15 +133,14 @@ export default function Solutions() {
               return (
                 <button
                   key={item.id}
-                  role="tab"
-                  aria-selected={selected}
+                  aria-pressed={selected}
+                  aria-controls="solution-panel"
                   type="button"
                   onClick={() => setActiveId(item.id)}
-                  className={`w-full sm:w-auto text-center rounded-xl px-4 sm:px-5 py-3 text-sm font-semibold transition-all duration-200 focus:outline-none focus-visible:ring-2 focus-visible:ring-[#E8A87C] ${
-                    selected
+                  className={`w-full sm:w-auto text-center rounded-xl px-4 sm:px-5 py-3 text-sm font-semibold transition-all duration-200 focus:outline-none focus-visible:ring-2 focus-visible:ring-[#E8A87C] ${selected
                       ? "bg-copper-gradient text-[#0B0E23] shadow-[0_10px_28px_-8px_rgba(217,138,95,0.6)]"
                       : "border border-white/10 bg-[#181D3D]/70 text-[#A6ADC8] hover:border-[#E8A87C]/40 hover:text-[#F8F5F1]"
-                  }`}
+                    }`}
                 >
                   {item.tabLabel}
                 </button>
@@ -153,97 +151,103 @@ export default function Solutions() {
 
         {/* Problem -> Solution -> Impact Interactive Panel */}
         <ScrollReveal delayMs={160}>
-          <div className="mt-6 sm:mt-8 grid gap-5 sm:gap-6 lg:grid-cols-3">
-            {/* 1. Problem */}
-            <div className="glass-card rounded-2xl p-5 sm:p-7 flex flex-col justify-between border-l-2 border-l-rose-400/70">
-              <div>
-                <div className="flex flex-wrap items-center justify-between gap-2">
-                  <span className="inline-flex items-center gap-1.5 rounded-full bg-rose-500/10 px-3 py-1 font-mono text-xs font-semibold text-rose-300 border border-rose-400/20">
-                    <AlertTriangle className="h-3.5 w-3.5" />
-                    01. The Problem
-                  </span>
-                  <span className="font-mono text-[11px] text-[#A6ADC8]">
-                    {current.category}
-                  </span>
-                </div>
+          <div id="solution-panel">
+            {SOLUTION_CASES.map((scenario) => (
+              <div key={scenario.id} hidden={scenario.id !== activeId}>
+                <div className="mt-6 sm:mt-8 grid gap-5 sm:gap-6 lg:grid-cols-3">
+                  {/* 1. Problem */}
+                  <div className="glass-card rounded-2xl p-5 sm:p-7 flex flex-col justify-between border-l-2 border-l-rose-400/70">
+                    <div>
+                      <div className="flex flex-wrap items-center justify-between gap-2">
+                        <span className="inline-flex items-center gap-1.5 rounded-full bg-rose-500/10 px-3 py-1 font-mono text-xs font-semibold text-rose-300 border border-rose-400/20">
+                          <AlertTriangle aria-hidden="true" className="h-3.5 w-3.5" />
+                          01. The Problem
+                        </span>
+                        <span className="font-mono text-[11px] text-[#A6ADC8]">
+                          {scenario.category}
+                        </span>
+                      </div>
 
-                <h3 className="mt-5 text-xl font-bold text-[#F8F5F1]">
-                  {current.problemTitle}
-                </h3>
-                <p className="mt-3 text-sm leading-relaxed text-[#A6ADC8]">
-                  {current.problemDetail}
-                </p>
-              </div>
-
-              <div className="mt-6 flex items-center gap-2 text-xs font-mono text-[#A6ADC8]/80">
-                <span>Manual Bottleneck</span>
-                <ArrowRight className="h-3.5 w-3.5 text-[#E8A87C]" />
-                <span className="text-[#E8A87C]">System Redesign</span>
-              </div>
-            </div>
-
-            {/* 2. Solution */}
-            <div className="glass-card rounded-2xl p-5 sm:p-7 flex flex-col justify-between border-l-2 border-l-[#E8A87C]">
-              <div>
-                <span className="inline-flex items-center gap-1.5 rounded-full bg-[#D98A5F]/15 px-3 py-1 font-mono text-xs font-semibold text-[#E8A87C] border border-[#E8A87C]/30">
-                  <Cpu className="h-3.5 w-3.5" />
-                  02. Engineered Solution
-                </span>
-
-                <h3 className="mt-5 text-xl font-bold text-[#F8F5F1]">
-                  {current.solutionTitle}
-                </h3>
-                <p className="mt-3 text-sm leading-relaxed text-[#A6ADC8]">
-                  {current.solutionDetail}
-                </p>
-              </div>
-
-              <div className="mt-6 flex flex-wrap gap-2">
-                {current.architectureTags.map((tag) => (
-                  <span
-                    key={tag}
-                    className="inline-flex items-center gap-1 rounded-lg bg-[#0B0E23]/80 px-2.5 py-1 text-xs font-medium text-[#F8F5F1]/90 border border-white/10"
-                  >
-                    <Check className="h-3 w-3 text-[#E8A87C]" />
-                    {tag}
-                  </span>
-                ))}
-              </div>
-            </div>
-
-            {/* 3. Impact */}
-            <div className="glass-card rounded-2xl p-5 sm:p-7 flex flex-col justify-between bg-gradient-to-br from-[#181D3D]/90 via-[#181D3D]/80 to-[#3B1E6D]/35">
-              <div>
-                <span className="inline-flex items-center gap-1.5 rounded-full bg-emerald-500/10 px-3 py-1 font-mono text-xs font-semibold text-emerald-300 border border-emerald-400/20">
-                  <TrendingUp className="h-3.5 w-3.5" />
-                  03. Business Impact
-                </span>
-
-                <div className="mt-5 space-y-3 sm:space-y-4">
-                  {current.impactMetrics.map((metric) => (
-                    <div
-                      key={metric.label}
-                      className="rounded-xl bg-[#0B0E23]/75 px-3.5 sm:px-4 py-3 border border-[#E8A87C]/15 flex items-baseline justify-between gap-2 sm:gap-4"
-                    >
-                      <span className="text-xl sm:text-2xl font-extrabold text-copper-gradient shrink-0">
-                        {metric.value}
-                      </span>
-                      <span className="text-xs sm:text-sm font-medium text-[#F8F5F1]/90 text-right">
-                        {metric.label}
-                      </span>
+                      <h3 className="mt-5 text-xl font-bold text-[#F8F5F1]">
+                        {scenario.problemTitle}
+                      </h3>
+                      <p className="mt-3 text-sm leading-relaxed text-[#A6ADC8]">
+                        {scenario.problemDetail}
+                      </p>
                     </div>
-                  ))}
+
+                    <div className="mt-6 flex items-center gap-2 text-xs font-mono text-[#A6ADC8]/80">
+                      <span>Manual Bottleneck</span>
+                      <ArrowRight aria-hidden="true" className="h-3.5 w-3.5 text-[#E8A87C]" />
+                      <span className="text-[#E8A87C]">System Redesign</span>
+                    </div>
+                  </div>
+
+                  {/* 2. Solution */}
+                  <div className="glass-card rounded-2xl p-5 sm:p-7 flex flex-col justify-between border-l-2 border-l-[#E8A87C]">
+                    <div>
+                      <span className="inline-flex items-center gap-1.5 rounded-full bg-[#D98A5F]/15 px-3 py-1 font-mono text-xs font-semibold text-[#E8A87C] border border-[#E8A87C]/30">
+                        <Cpu aria-hidden="true" className="h-3.5 w-3.5" />
+                        02. Engineered Solution
+                      </span>
+
+                      <h3 className="mt-5 text-xl font-bold text-[#F8F5F1]">
+                        {scenario.solutionTitle}
+                      </h3>
+                      <p className="mt-3 text-sm leading-relaxed text-[#A6ADC8]">
+                        {scenario.solutionDetail}
+                      </p>
+                    </div>
+
+                    <div className="mt-6 flex flex-wrap gap-2">
+                      {scenario.architectureTags.map((tag) => (
+                        <span
+                          key={tag}
+                          className="inline-flex items-center gap-1 rounded-lg bg-[#0B0E23]/80 px-2.5 py-1 text-xs font-medium text-[#F8F5F1]/90 border border-white/10"
+                        >
+                          <Check aria-hidden="true" className="h-3 w-3 text-[#E8A87C]" />
+                          {tag}
+                        </span>
+                      ))}
+                    </div>
+                  </div>
+
+                  {/* 3. Impact */}
+                  <div className="glass-card rounded-2xl p-5 sm:p-7 flex flex-col justify-between bg-gradient-to-br from-[#181D3D]/90 via-[#181D3D]/80 to-[#3B1E6D]/35">
+                    <div>
+                      <span className="inline-flex items-center gap-1.5 rounded-full bg-emerald-500/10 px-3 py-1 font-mono text-xs font-semibold text-emerald-300 border border-emerald-400/20">
+                        <TrendingUp aria-hidden="true" className="h-3.5 w-3.5" />
+                        03. Potential Benefits
+                      </span>
+
+                      <div className="mt-5 space-y-3 sm:space-y-4">
+                        {scenario.impactMetrics.map((metric) => (
+                          <div
+                            key={metric.label}
+                            className="rounded-xl bg-[#0B0E23]/75 px-3.5 sm:px-4 py-3 border border-[#E8A87C]/15 flex items-baseline justify-between gap-2 sm:gap-4"
+                          >
+                            <span className="text-xl sm:text-2xl font-extrabold text-copper-gradient shrink-0">
+                              {metric.value}
+                            </span>
+                            <span className="text-xs sm:text-sm font-medium text-[#F8F5F1]/90 text-right">
+                              {metric.label}
+                            </span>
+                          </div>
+                        ))}
+                      </div>
+                    </div>
+
+                    <a
+                      href="#contact"
+                      className="mt-6 focus-visible:ring-2 focus-visible:ring-[#E8A87C] inline-flex items-center justify-center gap-2 rounded-xl border border-[#E8A87C]/35 bg-[#0B0E23]/70 px-4 py-2.5 text-sm font-semibold text-[#E8A87C] transition-all hover:bg-copper-gradient hover:text-[#0B0E23]"
+                    >
+                      Discuss Your Software Needs
+                      <ArrowRight aria-hidden="true" className="h-4 w-4" />
+                    </a>
+                  </div>
                 </div>
               </div>
-
-              <a
-                href="#contact"
-                className="mt-6 inline-flex items-center justify-center gap-2 rounded-xl border border-[#E8A87C]/35 bg-[#0B0E23]/70 px-4 py-2.5 text-sm font-semibold text-[#E8A87C] transition-all hover:bg-copper-gradient hover:text-[#0B0E23]"
-              >
-                Solve a Similar Challenge
-                <ArrowRight className="h-4 w-4" />
-              </a>
-            </div>
+            ))}
           </div>
         </ScrollReveal>
       </div>

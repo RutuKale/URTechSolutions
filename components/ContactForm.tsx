@@ -69,7 +69,7 @@ export default function ContactForm() {
       nextErrors.email = "Please enter a valid email address.";
     }
     const digitsOnly = form.phone.replace(/\D/g, "");
-    if (digitsOnly.length < 7) {
+    if (digitsOnly.length < 7 || digitsOnly.length > 15) {
       nextErrors.phone = "Please enter a valid phone or WhatsApp number.";
     }
     if (!form.service) {
@@ -80,6 +80,7 @@ export default function ContactForm() {
 
   const handleSubmit = async (e: FormEvent<HTMLFormElement>) => {
     e.preventDefault();
+    if (isSubmitting) return;
     setSubmitError(null);
 
     const validationErrors = validate();
@@ -91,7 +92,7 @@ export default function ContactForm() {
     const db = getFirebaseDb();
     if (!db) {
       setSubmitError(
-        "Firebase is not configured yet. Please set your NEXT_PUBLIC_FIREBASE_* keys in .env.local to store inquiries in Firestore."
+        "Our inquiry form is temporarily unavailable. Please contact us directly by email or phone."
       );
       return;
     }
@@ -130,7 +131,8 @@ export default function ContactForm() {
   return (
     <section
       id="contact"
-      className="relative overflow-hidden py-14 sm:py-20 lg:py-28 bg-[#111633]/75 border-t border-white/5"
+      aria-labelledby="contact-heading"
+      className="relative overflow-hidden py-14 sm:py-20 lg:py-28 bg-[#111633]/75 border-t border-white/5 scroll-mt-24"
     >
       <div
         aria-hidden="true"
@@ -143,13 +145,12 @@ export default function ContactForm() {
             <span className="inline-block font-mono text-xs font-semibold uppercase tracking-[0.2em] text-[#E8A87C]">
               Start a Project
             </span>
-            <h2 className="mt-3 text-2xl font-extrabold tracking-tight text-[#F8F5F1] sm:text-4xl">
-              Let&apos;s Engineer Your{" "}
-              <span className="text-copper-gradient">Next System</span>
+            <h2 id="contact-heading" className="mt-3 text-2xl font-extrabold tracking-tight text-[#F8F5F1] sm:text-4xl">
+              Request a Custom Software{" "}
+              <span className="text-copper-gradient">Development Consultation</span>
             </h2>
             <p className="mt-4 text-base text-[#A6ADC8] sm:text-lg">
-              Tell us about the operational challenge you want to solve. We&apos;ll
-              review your requirements and follow up with a clear roadmap.
+              Discuss your ERP software, website development, custom web application or AI automation requirements with UR Tech Solutions. We serve businesses in Pune and Jalgaon and can help plan a solution for your needs.
             </p>
           </div>
         </ScrollReveal>
@@ -160,11 +161,10 @@ export default function ContactForm() {
             <div className="glass-card rounded-2xl p-5 sm:p-8 space-y-5 sm:space-y-6">
               <div>
                 <h3 className="text-xl font-bold text-[#F8F5F1]">
-                  Direct Consultation Channels
+                  Contact Our Software Development Team
                 </h3>
                 <p className="mt-2 text-sm text-[#A6ADC8]">
-                  Prefer a quick discussion before scoping? Reach our engineering
-                  team directly.
+                  Contact us directly to discuss your software requirements, project scope and estimated development cost.
                 </p>
               </div>
 
@@ -174,7 +174,7 @@ export default function ContactForm() {
                   className="flex items-start gap-3 sm:gap-4 rounded-xl border border-white/10 bg-[#0B0E23]/65 p-3.5 sm:p-4 transition-colors hover:border-[#E8A87C]/45"
                 >
                   <div className="flex h-10 w-10 shrink-0 items-center justify-center rounded-lg bg-[#D98A5F]/15 text-[#E8A87C]">
-                    <Mail className="h-5 w-5" />
+                    <Mail aria-hidden="true" className="h-5 w-5" />
                   </div>
                   <div className="min-w-0">
                     <p className="font-mono text-xs uppercase tracking-wider text-[#A6ADC8]">
@@ -191,11 +191,11 @@ export default function ContactForm() {
                   className="flex items-start gap-3 sm:gap-4 rounded-xl border border-white/10 bg-[#0B0E23]/65 p-3.5 sm:p-4 transition-colors hover:border-[#E8A87C]/45"
                 >
                   <div className="flex h-10 w-10 shrink-0 items-center justify-center rounded-lg bg-[#D98A5F]/15 text-[#E8A87C]">
-                    <Phone className="h-5 w-5" />
+                    <Phone aria-hidden="true" className="h-5 w-5" />
                   </div>
                   <div className="min-w-0">
                     <p className="font-mono text-xs uppercase tracking-wider text-[#A6ADC8]">
-                      Phone / WhatsApp
+                      Call Us
                     </p>
                     <p className="mt-0.5 text-sm font-semibold text-[#F8F5F1]">
                       +91 7841095520
@@ -203,9 +203,24 @@ export default function ContactForm() {
                   </div>
                 </a>
 
+                <a
+                  href="https://wa.me/917841095520"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  className="flex items-start gap-3 sm:gap-4 rounded-xl border border-white/10 bg-[#0B0E23]/65 p-3.5 sm:p-4 transition-colors hover:border-[#E8A87C]/45"
+                >
+                  <div className="flex h-10 w-10 shrink-0 items-center justify-center rounded-lg bg-[#D98A5F]/15 text-[#E8A87C]">
+                    <Phone aria-hidden="true" className="h-5 w-5" />
+                  </div>
+                  <div className="min-w-0">
+                    <p className="font-mono text-xs uppercase tracking-wider text-[#A6ADC8]">WhatsApp Us</p>
+                    <p className="mt-0.5 text-sm font-semibold text-[#F8F5F1]">Chat about your project</p>
+                  </div>
+                </a>
+
                 <div className="flex items-start gap-3 sm:gap-4 rounded-xl border border-white/10 bg-[#0B0E23]/65 p-3.5 sm:p-4">
                   <div className="flex h-10 w-10 shrink-0 items-center justify-center rounded-lg bg-[#D98A5F]/15 text-[#E8A87C]">
-                    <Clock className="h-5 w-5" />
+                    <Clock aria-hidden="true" className="h-5 w-5" />
                   </div>
                   <div className="min-w-0">
                     <p className="font-mono text-xs uppercase tracking-wider text-[#A6ADC8]">
@@ -219,14 +234,14 @@ export default function ContactForm() {
 
                 <div className="flex items-start gap-3 sm:gap-4 rounded-xl border border-white/10 bg-[#0B0E23]/65 p-3.5 sm:p-4">
                   <div className="flex h-10 w-10 shrink-0 items-center justify-center rounded-lg bg-[#D98A5F]/15 text-[#E8A87C]">
-                    <MapPin className="h-5 w-5" />
+                    <MapPin aria-hidden="true" className="h-5 w-5" />
                   </div>
                   <div className="min-w-0">
                     <p className="font-mono text-xs uppercase tracking-wider text-[#A6ADC8]">
-                      Delivery Reach
+                      Service Areas
                     </p>
                     <p className="mt-0.5 text-sm font-semibold text-[#F8F5F1]">
-                      Jalgaon &amp; Pune
+                      Jalgaon &amp; Pune, Maharashtra, India
                     </p>
                   </div>
                 </div>
@@ -234,12 +249,12 @@ export default function ContactForm() {
 
               <div className="border-t border-white/10 pt-5 space-y-2.5">
                 <div className="flex items-center gap-2.5 text-xs sm:text-sm text-[#F8F5F1]/90">
-                  <Shield className="h-4 w-4 text-[#E8A87C] shrink-0" />
-                  <span>NDA-friendly discovery &amp; full code ownership</span>
+                  <Shield aria-hidden="true" className="h-4 w-4 text-[#E8A87C] shrink-0" />
+                  <span>NDA-friendly discovery &amp; code ownership as agreed</span>
                 </div>
                 <div className="flex items-center gap-2.5 text-xs sm:text-sm text-[#F8F5F1]/90">
-                  <CheckCircle2 className="h-4 w-4 text-[#E8A87C] shrink-0" />
-                  <span>Response guaranteed within 1 business day</span>
+                  <CheckCircle2 aria-hidden="true" className="h-4 w-4 text-[#E8A87C] shrink-0" />
+                  <span>Project inquiries reviewed during business hours</span>
                 </div>
               </div>
             </div>
@@ -254,7 +269,7 @@ export default function ContactForm() {
                   className="py-10 text-center space-y-5"
                 >
                   <div className="mx-auto flex h-16 w-16 items-center justify-center rounded-full bg-emerald-500/15 border border-emerald-400/40 text-emerald-300 shadow-[0_0_30px_rgba(16,185,129,0.25)]">
-                    <CheckCircle2 className="h-8 w-8" />
+                    <CheckCircle2 aria-hidden="true" className="h-8 w-8" />
                   </div>
                   <div>
                     <h3 className="text-2xl font-bold text-[#F8F5F1]">
@@ -265,7 +280,7 @@ export default function ContactForm() {
                       <span className="text-[#F8F5F1] font-medium">
                         UR Tech Solutions
                       </span>
-                      . Your inquiry has been securely logged and our solution
+                      . Your inquiry has been received and our solution
                       architects will connect with you shortly.
                     </p>
                     <p className="mt-3 font-mono text-xs text-[#E8A87C]">
@@ -281,7 +296,7 @@ export default function ContactForm() {
                   </button>
                 </div>
               ) : (
-                <form onSubmit={handleSubmit} noValidate className="space-y-5">
+                <form onSubmit={handleSubmit} noValidate aria-label="Software development project inquiry" aria-busy={isSubmitting} className="space-y-5">
                   <div className="grid gap-5 sm:grid-cols-2">
                     {/* Full Name */}
                     <div>
@@ -303,13 +318,15 @@ export default function ContactForm() {
                           if (errors.name) setErrors({ ...errors, name: undefined });
                         }}
                         aria-invalid={Boolean(errors.name)}
+                        aria-describedby={errors.name ? "inquiry-name-error" : undefined}
+                        required
                         className={`${inputBaseClass} ${errors.name
                           ? "border-rose-400/70"
                           : "border-white/15 focus:border-[#E8A87C]"
                           }`}
                       />
                       {errors.name && (
-                        <p className="mt-1.5 text-xs text-rose-300">{errors.name}</p>
+                        <p id="inquiry-name-error" className="mt-1.5 text-xs text-rose-300">{errors.name}</p>
                       )}
                     </div>
 
@@ -334,13 +351,15 @@ export default function ContactForm() {
                             setErrors({ ...errors, email: undefined });
                         }}
                         aria-invalid={Boolean(errors.email)}
+                        aria-describedby={errors.email ? "inquiry-email-error" : undefined}
+                        required
                         className={`${inputBaseClass} ${errors.email
                           ? "border-rose-400/70"
                           : "border-white/15 focus:border-[#E8A87C]"
                           }`}
                       />
                       {errors.email && (
-                        <p className="mt-1.5 text-xs text-rose-300">
+                        <p id="inquiry-email-error" className="mt-1.5 text-xs text-rose-300">
                           {errors.email}
                         </p>
                       )}
@@ -370,13 +389,15 @@ export default function ContactForm() {
                             setErrors({ ...errors, phone: undefined });
                         }}
                         aria-invalid={Boolean(errors.phone)}
+                        aria-describedby={errors.phone ? "inquiry-phone-error" : undefined}
+                        required
                         className={`${inputBaseClass} ${errors.phone
                           ? "border-rose-400/70"
                           : "border-white/15 focus:border-[#E8A87C]"
                           }`}
                       />
                       {errors.phone && (
-                        <p className="mt-1.5 text-xs text-rose-300">
+                        <p id="inquiry-phone-error" className="mt-1.5 text-xs text-rose-300">
                           {errors.phone}
                         </p>
                       )}
@@ -393,6 +414,9 @@ export default function ContactForm() {
                       <select
                         id="inquiry-service"
                         name="service"
+                        required
+                        aria-invalid={Boolean(errors.service)}
+                        aria-describedby={errors.service ? "inquiry-service-error" : undefined}
                         value={form.service}
                         onChange={(e) =>
                           setForm({ ...form, service: e.target.value })
@@ -410,7 +434,7 @@ export default function ContactForm() {
                         ))}
                       </select>
                       {errors.service && (
-                        <p className="mt-1.5 text-xs text-rose-300">
+                        <p id="inquiry-service-error" className="mt-1.5 text-xs text-rose-300">
                           {errors.service}
                         </p>
                       )}
@@ -464,24 +488,29 @@ export default function ContactForm() {
                           setErrors({ ...errors, details: undefined });
                       }}
                       aria-invalid={Boolean(errors.details)}
+                      aria-describedby={errors.details ? "inquiry-details-error" : undefined}
                       className={`${inputBaseClass} resize-y ${errors.details
                         ? "border-rose-400/70"
                         : "border-white/15 focus:border-[#E8A87C]"
                         }`}
                     />
                     {errors.details && (
-                      <p className="mt-1.5 text-xs text-rose-300">
+                      <p id="inquiry-details-error" className="mt-1.5 text-xs text-rose-300">
                         {errors.details}
                       </p>
                     )}
                   </div>
+
+                  <p className="text-xs leading-relaxed text-[#A6ADC8]">
+                    We will use your contact details to respond to your project inquiry. Please do not include passwords or confidential information.
+                  </p>
 
                   {submitError && (
                     <div
                       role="alert"
                       className="flex items-start gap-3 rounded-xl border border-rose-400/35 bg-rose-500/10 p-4 text-sm text-rose-200"
                     >
-                      <AlertCircle className="mt-0.5 h-4 w-4 shrink-0 text-rose-300" />
+                      <AlertCircle aria-hidden="true" className="mt-0.5 h-4 w-4 shrink-0 text-rose-300" />
                       <span>{submitError}</span>
                     </div>
                   )}
@@ -493,13 +522,13 @@ export default function ContactForm() {
                   >
                     {isSubmitting ? (
                       <>
-                        <Loader2 className="h-5 w-5 animate-spin" />
+                        <Loader2 aria-hidden="true" className="h-5 w-5 animate-spin" />
                         Submitting Inquiry...
                       </>
                     ) : (
                       <>
-                        Send Project Inquiry
-                        <Send className="h-4 w-4 stroke-[2.25]" />
+                        Request a Project Consultation
+                        <Send aria-hidden="true" className="h-4 w-4 stroke-[2.25]" />
                       </>
                     )}
                   </button>

@@ -91,6 +91,7 @@ export default function Hero() {
   return (
     <section
       id="top"
+      aria-labelledby="hero-heading"
       className="relative overflow-hidden pt-8 pb-14 sm:pt-14 sm:pb-20 lg:pt-20 lg:pb-28"
     >
       {/* Ambient Royal Violet & Copper Glows */}
@@ -112,34 +113,33 @@ export default function Hero() {
           {/* Left Copy Column */}
           <div className="lg:col-span-6 space-y-5 sm:space-y-7 min-w-0">
             <div className="inline-flex max-w-full items-center gap-2 rounded-full border border-[#E8A87C]/30 bg-[#181D3D]/80 px-3.5 sm:px-4 py-1.5 text-xs sm:text-sm font-medium text-[#E8A87C] shadow-[0_0_24px_rgba(217,138,95,0.18)] backdrop-blur-md">
-              <Sparkles className="h-3.5 w-3.5 shrink-0 text-[#E8A87C]" />
+              <Sparkles aria-hidden="true" className="h-3.5 w-3.5 shrink-0 text-[#E8A87C]" />
               <span className="truncate">Custom Software &amp; ERP Solutions</span>
             </div>
 
-            <h1 className="text-[2rem] leading-[1.14] font-extrabold tracking-tight text-[#F8F5F1] sm:text-5xl lg:text-[3.4rem] lg:leading-[1.1]">
-              Turning Real-World Problems Into{" "}
-              <span className="text-copper-gradient">Scalable Software.</span>
+            <h1 id="hero-heading" className="text-[2rem] leading-[1.14] font-extrabold tracking-tight text-[#F8F5F1] sm:text-5xl lg:text-[3.4rem] lg:leading-[1.1]">
+              Custom Software Development for{" "}
+              <span className="text-copper-gradient">Modern Businesses.</span>
             </h1>
 
             <p className="max-w-xl text-base leading-relaxed text-[#A6ADC8] sm:text-lg">
-              We design and engineer tailor-made{" "}
+              UR Tech Solutions develops custom business software, including{" "}
               <strong className="font-semibold text-[#F8F5F1]">
-                ERP platforms
+                ERP software solutions
               </strong>
-              , high-converting{" "}
+              , professional{" "}
               <strong className="font-semibold text-[#F8F5F1]">
-                websites
+                website development
               </strong>
-              , internal{" "}
+              , tailored{" "}
               <strong className="font-semibold text-[#F8F5F1]">
-                business automation systems
+                business process automation systems
               </strong>
               , and{" "}
               <strong className="font-semibold text-[#F8F5F1]">
-                web &amp; mobile applications
+                web and mobile applications
               </strong>{" "}
-              built around your exact operational workflows for measurable
-              impact.
+              designed to simplify workflows and support business growth.
             </p>
 
             {/* Primary & Secondary CTAs */}
@@ -149,14 +149,14 @@ export default function Hero() {
                 className="inline-flex items-center justify-center gap-2 rounded-xl bg-copper-gradient px-7 py-3.5 text-base font-bold text-[#0B0E23] shadow-[0_14px_34px_-10px_rgba(217,138,95,0.65)] transition-all duration-200 hover:brightness-110 hover:-translate-y-0.5 focus:outline-none focus-visible:ring-2 focus-visible:ring-[#F8F5F1]"
               >
                 Get a Free Consultation
-                <ArrowRight className="h-4 w-4 stroke-[2.4]" />
+                <ArrowRight aria-hidden="true" className="h-4 w-4 stroke-[2.4]" />
               </a>
 
               <a
                 href="#services"
                 className="inline-flex items-center justify-center gap-2 rounded-xl border border-[#E8A87C]/30 bg-[#181D3D]/65 px-7 py-3.5 text-base font-semibold text-[#F8F5F1] backdrop-blur-md transition-all duration-200 hover:border-[#E8A87C]/70 hover:bg-[#181D3D] focus:outline-none focus-visible:ring-2 focus-visible:ring-[#E8A87C]"
               >
-                Explore Services
+                Explore Software Services
               </a>
             </div>
 
@@ -227,9 +227,8 @@ export default function Hero() {
                 {[0, 1, 2, 3, 4].map((idx) => (
                   <path
                     key={idx}
-                    d={`M -20 ${380 + idx * 8} Q 150 ${310 + idx * 14}, 290 ${
-                      365 + idx * 5
-                    } T 580 ${315 + idx * 9}`}
+                    d={`M -20 ${380 + idx * 8} Q 150 ${310 + idx * 14}, 290 ${365 + idx * 5
+                      } T 580 ${315 + idx * 9}`}
                     fill="none"
                     stroke="url(#heroWaveMesh)"
                     strokeWidth={idx === 0 ? "1.6" : "1"}
@@ -276,7 +275,7 @@ export default function Hero() {
                   </div>
                   <div>
                     <p className="font-mono text-[10px] uppercase tracking-wider text-[#A6ADC8]">
-                      Operational ROI
+                      Operational efficiency
                     </p>
                     <p className="text-xs sm:text-sm font-bold text-[#F8F5F1]">
                       Built for <span className="text-copper-gradient">Scale</span>
@@ -294,7 +293,7 @@ export default function Hero() {
                     <span className="h-2.5 w-2.5 rounded-full bg-[#E8A87C]/60" />
                     <span className="h-2.5 w-2.5 rounded-full bg-[#A6ADC8]/35" />
                     <span className="ml-2 font-mono text-[11px] text-[#A6ADC8]">
-                      ur-platform.app
+                      Illustrative system demo
                     </span>
                   </div>
 
@@ -312,11 +311,10 @@ export default function Hero() {
                           aria-selected={active}
                           type="button"
                           onClick={() => setActiveTab(mod.id)}
-                          className={`inline-flex items-center justify-center gap-1 sm:gap-1.5 rounded-lg px-2 sm:px-2.5 py-1.5 sm:py-1 text-[11px] sm:text-xs font-semibold transition-all whitespace-nowrap ${
-                            active
+                          className={`inline-flex items-center justify-center gap-1 sm:gap-1.5 rounded-lg px-2 sm:px-2.5 py-1.5 sm:py-1 text-[11px] sm:text-xs font-semibold transition-all whitespace-nowrap ${active
                               ? "bg-copper-gradient text-[#0B0E23] shadow-sm"
                               : "text-[#A6ADC8] hover:text-[#F8F5F1]"
-                          }`}
+                            }`}
                         >
                           {mod.id === "erp" && <Database className="h-3 w-3 shrink-0" />}
                           {mod.id === "automation" && (
@@ -425,9 +423,8 @@ export default function Hero() {
                   {current.stats.map((stat, idx) => (
                     <div
                       key={stat.label}
-                      className={`rounded-xl border border-white/8 bg-[#181D3D]/55 px-3 py-2.5 ${
-                        idx === 0 ? "col-span-2 sm:col-span-1" : ""
-                      }`}
+                      className={`rounded-xl border border-white/8 bg-[#181D3D]/55 px-3 py-2.5 ${idx === 0 ? "col-span-2 sm:col-span-1" : ""
+                        }`}
                     >
                       <p className="text-[11px] text-[#A6ADC8] truncate">
                         {stat.label}
